@@ -1,0 +1,5 @@
+One day, <name> woke up feeling <emotion>. They grabbed their <object> and ran to
+the <place>.
+Suddenly, a <creature> appeared and shouted, "<exclamation>!"
+Without thinking, <name> <verb> as fast as they could.
+Later that evening, they told everyone, "I’ll never go near a <creature> again!"
